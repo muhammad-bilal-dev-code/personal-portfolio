@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Bilal | Full-Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans">
+
+    <nav class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold tracking-wider text-indigo-400">BILAL.<span class="text-white">DEV</span></h1>
+        <div class="space-x-6 text-sm font-medium">
+            <a href="#home" class="hover:text-indigo-400 transition">Home</a>
+            <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+            <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+            <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-[85vh] flex flex-col justify-center items-center text-center px-4">
+        <span class="text-indigo-400 font-mono tracking-widest text-sm uppercase mb-3">Hi, my name is</span>
+        <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-4">Muhammad Bilal.</h2>
+        <h3 class="text-3xl md:text-5xl font-bold text-slate-400 mb-6">I build things for the web.</h3>
+        <p class="max-w-xl text-slate-400 leading-relaxed mb-8">
+            I am a passionate Full-Stack Web Developer specialized in crafting responsive frontends and robust backend systems using modern frameworks like React, .NET, and PHP.
+        </p>
+        <a href="#projects" class="border border-indigo-400 text-indigo-400 px-6 py-3 rounded hover:bg-indigo-400/10 transition font-medium">
+            Check out my work!
+        </a>
+    </section>
+
+    <section id="skills" class="py-20 max-w-5xl mx-auto px-6">
+        <div class="flex items-center space-x-4 mb-12">
+            <h3 class="text-3xl font-bold text-white">My Tech Stack</h3>
+            <div class="h-[1px] bg-slate-700 flex-grow"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-slate-800 p-6 rounded-lg border border-slate-700/50">
+                <h4 class="text-indigo-400 font-bold mb-3">Frontend</h4>
+                <p class="text-sm text-slate-300">HTML5, CSS3, JavaScript, Bootstrap</p>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-lg border border-slate-700/50">
+                <h4 class="text-indigo-400 font-bold mb-3">Frameworks</h4>
+                <p class="text-sm text-slate-300">React.js, Next.js, Angular</p>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-lg border border-slate-700/50">
+                <h4 class="text-indigo-400 font-bold mb-3">Backend</h4>
+                <p class="text-sm text-slate-300">.NET, PHP, JSON</p>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-lg border border-slate-700/50">
+                <h4 class="text-indigo-400 font-bold mb-3">Databases</h4>
+                <p class="text-sm text-slate-300">MySQL, MongoDB, XAMPP</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 max-w-5xl mx-auto px-6">
+        <div class="flex items-center space-x-4 mb-12">
+            <h3 class="text-3xl font-bold text-white">Some Things I've Built</h3>
+            <div class="h-[1px] bg-slate-700 flex-grow"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-slate-800 rounded-lg p-6 border border-slate-700/50 hover:-translate-y-2 transition duration-300">
+                <span class="text-xs text-indigo-400 font-mono">Featured Project</span>
+                <h4 class="text-xl font-bold text-white mt-1 mb-3">E-Commerce Web Application</h4>
+                <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+                    A fully responsive online store built with PHP and MySQL. Features dynamic product management using JSON data and clean Bootstrap styling.
+                </p>
+                <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                    <span class="bg-slate-900 px-2 py-1 rounded">PHP</span> 
+                    <span class="bg-slate-900 px-2 py-1 rounded">MySQL</span> 
+                    <span class="bg-slate-900 px-2 py-1 rounded">Bootstrap</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg p-6 border border-slate-700/50 hover:-translate-y-2 transition duration-300">
+                <span class="text-xs text-indigo-400 font-mono">Featured Project</span>
+                <h4 class="text-xl font-bold text-white mt-1 mb-3">Dynamic CMS Dashboard</h4>
+                <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+                    A powerful content management system dashboard designed using React.js and backed by a robust .NET architecture for data security.
+                </p>
+                <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                    <span class="bg-slate-900 px-2 py-1 rounded">React.js</span> 
+                    <span class="bg-slate-900 px-2 py-1 rounded">.NET</span> 
+                    <span class="bg-slate-900 px-2 py-1 rounded">Tailwind CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 text-center max-w-xl mx-auto px-6">
+        <h3 class="text-4xl font-bold text-white mb-4">Get In Touch</h3>
+        <p class="text-slate-400 mb-8">
+            I am currently looking for new entry-level opportunities. Whether you have a question or just want to say hi, my inbox is always open!
+        </p>
+        <a href="mailto:bilal2015004@gmail.com" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded font-medium transition">
+            Say Hello
+        </a>
+    </section>
+
+    <footer class="py-8 text-center text-xs text-slate-500 border-t border-slate-800">
+        <p>Designed & Built by Muhammad Bilal &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
